@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stanley Store - Premium Tumbler Collection</title>
+  <meta name="description" content="Website penjualan tumbler Stanley dengan desain modern, animasi halus, dan tampilan premium." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stanley: {
+              50: '#f4faf7',
+              100: '#e6f4ec',
+              200: '#cae7d7',
+              300: '#9fd3b5',
+              400: '#6db78d',
+              500: '#3f9568',
+              600: '#2f7852',
+              700: '#285f43',
+              800: '#234d38',
+              900: '#1f4030'
+            }
+          },
+          boxShadow: {
+            glow: '0 0 0 1px rgba(255,255,255,0.1), 0 10px 30px rgba(20, 83, 45, 0.18)',
+            soft: '0 20px 60px rgba(15, 23, 42, 0.18)'
+          },
+          animation: {
+            float: 'float 6s ease-in-out infinite',
+            blob: 'blob 10s infinite',
+            shimmer: 'shimmer 2.5s linear infinite',
+            revealUp: 'revealUp 1s ease forwards',
+            pulseSoft: 'pulseSoft 3s ease-in-out infinite'
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-16px)' }
+            },
+            blob: {
+              '0%, 100%': { transform: 'translate(0px, 0px) scale(1)' },
+              '33%': { transform: 'translate(30px, -20px) scale(1.05)' },
+              '66%': { transform: 'translate(-20px, 20px) scale(0.96)' }
+            },
+            shimmer: {
+              '0%': { transform: 'translateX(-150%)' },
+              '100%': { transform: 'translateX(250%)' }
+            },
+            revealUp: {
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
+            },
+            pulseSoft: {
+              '0%, 100%': { boxShadow: '0 0 0 0 rgba(63,149,104,0.2)' },
+              '50%': { boxShadow: '0 0 0 18px rgba(63,149,104,0)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-white antialiased selection:bg-stanley-500 selection:text-white overflow-x-hidden">
+
+  <div class="fixed inset-0 -z-50 bg-[radial-gradient(circle_at_top_left,_rgba(63,149,104,0.18),_transparent_30%),radial-gradient(circle_at_bottom_right,_rgba(255,255,255,0.08),_transparent_25%),linear-gradient(to_bottom,_#020617,_#0f172a,_#020617)]"></div>
+  <div class="fixed top-20 left-10 w-72 h-72 bg-stanley-500/20 blur-3xl rounded-full animate-blob -z-40"></div>
+  <div class="fixed bottom-20 right-10 w-80 h-80 bg-emerald-300/10 blur-3xl rounded-full animate-blob [animation-delay:2s] -z-40"></div>
+
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/60 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-stanley-400 to-stanley-700 shadow-glow flex items-center justify-center group-hover:scale-110 transition duration-500">
+            <span class="font-black text-lg">S</span>
+          </div>
+          <div>
+            <h1 class="text-xl font-extrabold tracking-wide">STANLEY STORE</h1>
+            <p class="text-xs text-white/60">Premium Tumbler Collection</p>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm text-white/80">
+          <a href="#produk" class="hover:text-stanley-300 transition">Produk</a>
+          <a href="#keunggulan" class="hover:text-stanley-300 transition">Keunggulan</a>
+          <a href="#testimoni" class="hover:text-stanley-300 transition">Testimoni</a>
+          <a href="#kontak" class="hover:text-stanley-300 transition">Kontak</a>
+        </nav>
+
+        <a href="#produk" class="inline-flex items-center gap-2 bg-stanley-500 hover:bg-stanley-400 text-white px-5 py-3 rounded-full font-semibold transition duration-300 hover:scale-105 shadow-glow">
+          Beli Sekarang
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-stanley-400/30 bg-white/5 text-stanley-200 text-sm mb-6 animate-pulseSoft">
+            <span class="w-2.5 h-2.5 bg-stanley-400 rounded-full"></span>
+            Tumbler Stanley Original & Stylish
+          </span>
+
+          <h2 class="text-4xl md:text-6xl font-black leading-tight">
+            Minum Lebih
+            <span class="bg-gradient-to-r from-stanley-300 via-emerald-200 to-stanley-500 bg-clip-text text-transparent">
+              Elegan
+            </span>
+            dengan Stanley
+          </h2>
+
+          <p class="mt-6 text-lg text-white/70 max-w-xl leading-relaxed">
+            Website penjualan tumbler Stanley dengan desain premium, modern, dan cocok untuk kebutuhan harian, kerja, traveling, hingga hadiah eksklusif.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#produk" class="btn-shine relative overflow-hidden inline-flex items-center justify-center px-7 py-4 rounded-full bg-stanley-500 hover:bg-stanley-400 font-bold transition duration-300 hover:-translate-y-1">
+              Lihat Koleksi
+              <span class="shine"></span>
+            </a>
+            <a href="#keunggulan" class="inline-flex items-center justify-center px-7 py-4 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 font-semibold transition duration-300 hover:-translate-y-1">
+              Kenapa Stanley?
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 max-w-lg">
+            <div class="glass-card p-4 rounded-2xl">
+              <h3 class="text-2xl font-extrabold text-stanley-300">500+</h3>
+              <p class="text-sm text-white/65">Pelanggan puas</p>
+            </div>
+            <div class="glass-card p-4 rounded-2xl">
+              <h3 class="text-2xl font-extrabold text-stanley-300">4.9/5</h3>
+              <p class="text-sm text-white/65">Rating produk</p>
+            </div>
+            <div class="glass-card p-4 rounded-2xl">
+              <h3 class="text-2xl font-extrabold text-stanley-300">100%</h3>
+              <p class="text-sm text-white/65">Desain premium</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative reveal">
+          <div class="absolute inset-0 bg-gradient-to-br from-stanley-500/20 to-emerald-300/10 blur-3xl rounded-full scale-90"></div>
+
+          <div class="relative mx-auto max-w-md animate-float">
+            <div class="glass-card rounded-[2rem] p-6 shadow-soft border border-white/10">
+              <div class="relative rounded-[1.75rem] bg-gradient-to-b from-slate-800 to-slate-900 p-8 overflow-hidden">
+                <div class="absolute -top-8 -right-8 w-28 h-28 bg-stanley-400/20 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-8 -left-8 w-28 h-28 bg-white/10 rounded-full blur-2xl"></div>
+
+                <div class="mx-auto w-full h-[380px] rounded-[2rem] flex items-center justify-center p-4 relative">
+                  <img src="https://au.stanley1913.com/cdn/shop/files/Web_PNG_Square-SCOVILLETheQuencherH2.OFlowState_Tumbler40OZ-IbizaSunset_-Front_afb5957c-79bc-4054-8f93-ef0ebca76577.png?v=1754530450" alt="Stanley Quencher Tumbler" class="max-h-full object-contain drop-shadow-[0_20px_30px_rgba(0,0,0,0.5)] transition duration-500 hover:scale-105" />
+                </div>
+
+                <div class="mt-6 flex items-center justify-between gap-4">
+                  <div>
+                    <h3 class="text-2xl font-extrabold">Stanley Quencher</h3>
+                    <p class="text-white/60">Hydration with premium style</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-sm text-white/50 line-through">Rp699.000</p>
+                    <p class="text-2xl font-black text-stanley-300">Rp499.000</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute -top-5 -left-5 glass-card px-4 py-3 rounded-2xl rotate-[-8deg] animate-float [animation-delay:1s]">
+              <p class="text-sm font-semibold">Best Seller</p>
+            </div>
+
+            <div class="absolute -bottom-5 -right-5 glass-card px-4 py-3 rounded-2xl rotate-[8deg] animate-float [animation-delay:2s]">
+              <p class="text-sm font-semibold">Free Shipping</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-8 border-y border-white/10 bg-white/5">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 overflow-hidden">
+      <div class="marquee flex gap-16 items-center whitespace-nowrap text-white/40 font-bold tracking-[0.3em] uppercase">
+        <span>Stanley</span>
+        <span>Premium</span>
+        <span>Original</span>
+        <span>Vacuum Bottle</span>
+        <span>Lifestyle</span>
+        <span>Hydration</span>
+        <span>Exclusive</span>
+        <span>Stanley</span>
+        <span>Premium</span>
+        <span>Original</span>
+        <span>Vacuum Bottle</span>
+        <span>Lifestyle</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="produk" class="py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <p class="text-stanley-300 font-semibold tracking-[0.2em] uppercase text-sm">Koleksi Unggulan</p>
+        <h2 class="mt-3 text-4xl md:text-5xl font-black">Pilih Stanley Favorit Anda</h2>
+        <p class="mt-5 text-white/65 text-lg">
+          Desain elegan, kapasitas besar, dan performa suhu tahan lama untuk gaya hidup aktif.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8 mt-14">
+        <article class="product-card reveal group bg-slate-900/60 rounded-3xl border border-white/10 overflow-hidden">
+          <div class="h-72 bg-gradient-to-br from-emerald-950/40 to-slate-900 flex items-center justify-center p-6 border-b border-white/5">
+            <img src="https://termosmexico.com/cdn/shop/files/QUENCHERH2.0FLOWSTATE_TUMBLER40OZRoseQuartz_1024x1024.webp?v=1714439313" alt="Stanley Classic White" class="h-full object-contain drop-shadow-xl group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-2xl font-bold">Stanley Classic White</h3>
+              <span class="px-3 py-1 rounded-full text-xs bg-stanley-500/20 text-stanley-200 border border-stanley-400/20">Hot</span>
+            </div>
+            <p class="mt-3 text-white/65">Tampilan bersih dan mewah untuk kerja, kampus, dan daily use.</p>
+            <div class="mt-5 flex items-end justify-between">
+              <div>
+                <p class="text-sm text-white/40 line-through">Rp650.000</p>
+                <p class="text-2xl font-extrabold text-stanley-300">Rp475.000</p>
+              </div>
+              <a href="#" class="px-5 py-3 rounded-full bg-white/10 hover:bg-stanley-500 transition duration-300 font-semibold">
+                Beli
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal group bg-slate-900/60 rounded-3xl border border-white/10 overflow-hidden">
+          <div class="h-72 bg-gradient-to-br from-slate-800 to-slate-950 flex items-center justify-center p-6 border-b border-white/5">
+            <img src="https://www.stanley1913.com/cdn/shop/files/Web_PNG_Square-The_Quencher_Luxe_Tumbler_30OZ_-_Midnight_Ruby_-Front.png?v=1756745626&width=1200" alt="Stanley Matte Black" class="h-full object-contain drop-shadow-xl group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-2xl font-bold">Stanley Matte Black</h3>
+              <span class="px-3 py-1 rounded-full text-xs bg-white/10 text-white border border-white/10">New</span>
+            </div>
+            <p class="mt-3 text-white/65">Elegan, bold, dan cocok untuk Anda yang suka desain minimalis premium.</p>
+            <div class="mt-5 flex items-end justify-between">
+              <div>
+                <p class="text-sm text-white/40 line-through">Rp720.000</p>
+                <p class="text-2xl font-extrabold text-stanley-300">Rp525.000</p>
+              </div>
+              <a href="#" class="px-5 py-3 rounded-full bg-white/10 hover:bg-stanley-500 transition duration-300 font-semibold">
+                Beli
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal group bg-slate-900/60 rounded-3xl border border-white/10 overflow-hidden">
+          <div class="h-72 bg-gradient-to-br from-rose-950/30 to-slate-900 flex items-center justify-center p-6 border-b border-white/5">
+            <img src="https://uk.stanley1913.com/cdn/shop/files/Web_PNG_Square-TheQuencherH2.0FlowStateTumbler40OZ-BabyBowPinkPeppermint-Front_6932a9f9-2e43-414a-ac80-abf553887ee2.png?v=1761668956&width=1515" alt="Stanley Rose Pink" class="h-full object-contain drop-shadow-xl group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-2xl font-bold">Stanley Rose Pink</h3>
+              <span class="px-3 py-1 rounded-full text-xs bg-pink-500/20 text-pink-200 border border-pink-400/20">Limited</span>
+            </div>
+            <p class="mt-3 text-white/65">Pilihan manis dan stylish dengan sentuhan feminine modern.</p>
+            <div class="mt-5 flex items-end justify-between">
+              <div>
+                <p class="text-sm text-white/40 line-through">Rp700.000</p>
+                <p class="text-2xl font-extrabold text-stanley-300">Rp510.000</p>
+              </div>
+              <a href="#" class="px-5 py-3 rounded-full bg-white/10 hover:bg-stanley-500 transition duration-300 font-semibold">
+                Beli
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="keunggulan" class="py-24 border-y border-white/10 bg-white/5">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal">
+          <p class="text-stanley-300 font-semibold tracking-[0.2em] uppercase text-sm">Keunggulan Stanley</p>
+          <h2 class="mt-3 text-4xl md:text-5xl font-black">Bukan Sekadar Tumbler Biasa</h2>
+          <p class="mt-5 text-white/65 text-lg leading-relaxed">
+            Stanley hadir dengan identitas premium, performa tahan suhu, material kokoh, dan desain ikonik yang membuatnya terlihat eksklusif di mana pun Anda berada.
+          </p>
+
+          <div class="mt-8 grid gap-4">
+            <div class="glass-card rounded-2xl p-5 hover:translate-x-2 transition duration-500">
+              <h3 class="font-bold text-xl">Tahan Panas & Dingin Lebih Lama</h3>
+              <p class="text-white/65 mt-2">Menjaga suhu minuman tetap stabil untuk aktivitas sepanjang hari.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5 hover:translate-x-2 transition duration-500">
+              <h3 class="font-bold text-xl">Desain Premium Ikonik</h3>
+              <p class="text-white/65 mt-2">Cocok digunakan di kantor, gym, mobil, dan gaya hidup modern.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5 hover:translate-x-2 transition duration-500">
+              <h3 class="font-bold text-xl">Material Kokoh & Tahan Lama</h3>
+              <p class="text-white/65 mt-2">Kesan mewah dengan daya tahan yang kuat untuk pemakaian jangka panjang.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6 reveal">
+          <div class="glass-card rounded-3xl p-8 card-hover">
+            <div class="w-14 h-14 rounded-2xl bg-stanley-500/20 border border-stanley-400/20 flex items-center justify-center text-2xl">❄</div>
+            <h3 class="mt-5 text-2xl font-bold">Insulated</h3>
+            <p class="mt-2 text-white/65">Menjaga suhu minuman dingin atau panas lebih optimal.</p>
+          </div>
+
+          <div class="glass-card rounded-3xl p-8 card-hover">
+            <div class="w-14 h-14 rounded-2xl bg-stanley-500/20 border border-stanley-400/20 flex items-center justify-center text-2xl">✦</div>
+            <h3 class="mt-5 text-2xl font-bold">Luxury Look</h3>
+            <p class="mt-2 text-white/65">Tampilan modern untuk kesan elegan dan profesional.</p>
+          </div>
+
+          <div class="glass-card rounded-3xl p-8 card-hover">
+            <div class="w-14 h-14 rounded-2xl bg-stanley-500/20 border border-stanley-400/20 flex items-center justify-center text-2xl">⚡</div>
+            <h3 class="mt-5 text-2xl font-bold">Daily Ready</h3>
+            <p class="mt-2 text-white/65">Nyaman dipakai setiap hari dengan kapasitas praktis.</p>
+          </div>
+
+          <div class="glass-card rounded-3xl p-8 card-hover">
+            <div class="w-14 h-14 rounded-2xl bg-stanley-500/20 border border-stanley-400/20 flex items-center justify-center text-2xl">✔</div>
+            <h3 class="mt-5 text-2xl font-bold">Exclusive Gift</h3>
+            <p class="mt-2 text-white/65">Sangat cocok dijadikan hadiah premium yang berkelas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimoni" class="py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <p class="text-stanley-300 font-semibold tracking-[0.2em] uppercase text-sm">Testimoni</p>
+        <h2 class="mt-3 text-4xl md:text-5xl font-black">Apa Kata Pelanggan</h2>
+        <p class="mt-5 text-white/65 text-lg">
+          Tampilan mewah dan kualitas premium membuat Stanley jadi favorit banyak orang.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8 mt-14">
+        <div class="glass-card rounded-3xl p-8 reveal card-hover">
+          <p class="text-stanley-300 text-xl mb-4">★★★★★</p>
+          <p class="text-white/75 leading-relaxed">
+            "Desainnya keren banget, kelihatan mahal dan sangat nyaman dibawa ke kantor. Bikin meja kerja jadi lebih estetik."
+          </p>
+          <div class="mt-6">
+            <h3 class="font-bold text-lg">Nadia A.</h3>
+            <p class="text-white/45 text-sm">Jakarta</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 reveal card-hover">
+          <p class="text-stanley-300 text-xl mb-4">★★★★★</p>
+          <p class="text-white/75 leading-relaxed">
+            "Saya suka finishing-nya. Terlihat premium, solid, dan cocok untuk aktivitas gym sampai meeting."
+          </p>
+          <div class="mt-6">
+            <h3 class="font-bold text-lg">Rizky M.</h3>
+            <p class="text-white/45 text-sm">Bandung</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8 reveal card-hover">
+          <p class="text-stanley-300 text-xl mb-4">★★★★★</p>
+          <p class="text-white/75 leading-relaxed">
+            "Warnanya cantik dan elegan. Cocok dijadikan hadiah. Pengiriman cepat dan packing aman."
+          </p>
+          <div class="mt-6">
+            <h3 class="font-bold text-lg">Salsa R.</h3>
+            <p class="text-white/45 text-sm">Surabaya</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-r from-stanley-800 via-stanley-700 to-stanley-500 p-10 md:p-14 reveal">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,_white,_transparent_25%)]"></div>
+        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          <div>
+            <p class="text-white/80 font-semibold tracking-[0.2em] uppercase text-sm">Promo Terbatas</p>
+            <h2 class="mt-3 text-3xl md:text-5xl font-black max-w-2xl leading-tight">
+              Dapatkan Stanley Favorit Anda Hari Ini
+            </h2>
+            <p class="mt-4 text-white/80 max-w-2xl">
+              Tumbler premium untuk gaya hidup aktif, elegan, dan modern. Stok terbatas untuk beberapa warna pilihan.
+            </p>
+          </div>
+          <a href="#kontak" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-stanley-800 hover:bg-slate-100 font-extrabold transition duration-300 hover:scale-105">
+            Pesan Sekarang
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="kontak" class="border-t border-white/10 bg-slate-950/60">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <h3 class="text-2xl font-black">STANLEY STORE</h3>
+          <p class="mt-4 text-white/60 leading-relaxed">
+            Menyediakan tumbler Stanley premium dengan tampilan modern, elegan, dan cocok untuk kebutuhan harian.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg">Menu</h4>
+          <ul class="mt-4 space-y-3 text-white/60">
+            <li><a href="#produk" class="hover:text-stanley-300 transition">Produk</a></li>
+            <li><a href="#keunggulan" class="hover:text-stanley-300 transition">Keunggulan</a></li>
+            <li><a href="#testimoni" class="hover:text-stanley-300 transition">Testimoni</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg">Kontak</h4>
+          <ul class="mt-4 space-y-3 text-white/60">
+            <li>Email: stanleystore@email.com</li>
+            <li>WhatsApp: 0812-3456-7890</li>
+            <li>Instagram: @stanley.store</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-white/10 text-sm text-white/40 flex flex-col md:flex-row gap-3 justify-between">
+        <p>© 2026 Stanley Store. All rights reserved.</p>
+        <p>Designed with premium visual experience.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
